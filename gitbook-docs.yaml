@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Module Installer Tutorial
+  structure:
+    - type: space
+      key: space-moduleinstaller-tutorial
+      title: XOOPS Module Installer Tutorial
+      path: moduleinstaller-tutorial
+      default: true
+      content:
+        directory: ./
